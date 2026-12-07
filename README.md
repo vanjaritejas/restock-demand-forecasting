@@ -5,6 +5,10 @@ tells a shop owner, in plain words, **how many of each product they will probabl
 sell in the next 4 weeks and how many to order**, so they neither run out nor
 sit on leftover stock.
 
+**Live app:** https://restock-demand-forecasting.streamlit.app
+
+**Full report (PDF, 20 pages, plain language):** [docs/Restock_Report.pdf](docs/Restock_Report.pdf)
+
 ![Restock home page](docs/screenshots/home_desktop.jpg)
 
 ## The industry problem
@@ -113,6 +117,8 @@ python scripts/train.py        # downloads the data (45 MB), backtests, saves mo
 python scripts/make_sample.py  # the example CSV used in the app
 streamlit run app/streamlit_app.py
 pytest -q
+python scripts/make_figures.py # charts for the report
+python scripts/build_report.py # docs/Restock_Report.pdf
 ```
 
 The trained model, the small processed weekly tables and the example CSV
@@ -126,6 +132,8 @@ app/ui.py                styles, icons and the hero animation
 src/demandcast/          data cleaning, features, models, metrics, forecasting
 scripts/train.py         backtest + final training
 scripts/make_sample.py   example upload file
+scripts/make_figures.py  report charts (reports/figures/)
+scripts/build_report.py  the PDF report (docs/Restock_Report.pdf)
 reports/metrics.json     backtest results
 tests/                   unit tests and a model smoke test
 ```

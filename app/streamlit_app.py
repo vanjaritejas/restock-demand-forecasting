@@ -368,9 +368,12 @@ if m:
             "shop's busy seasons may be different from this store's.\n"
             f"- **Backtest:** {m['backtest_products']} products, weeks {m['backtest_weeks'][0]} to "
             f"{m['backtest_weeks'][1]}, retrained every 4 weeks on past data only.\n"
-            "- **WAPE** = total forecast error ÷ total real sales.")
+            "- **WAPE** = total forecast error ÷ total real sales.\n"
+            "- **Full report:** [20-page PDF with every result, chart and limit]"
+            "(https://github.com/vanjaritejas/restock-demand-forecasting/blob/main/docs/Restock_Report.pdf)")
 
 show("""
-<div class="rs-foot">Data: <a href="https://archive.ics.uci.edu/dataset/502/online+retail+ii" target="_blank">Online Retail II</a>
+<div class="rs-foot"><a href="https://github.com/vanjaritejas/restock-demand-forecasting/blob/main/docs/Restock_Report.pdf" target="_blank">Read the full report (PDF)</a> ·
+<a href="https://github.com/vanjaritejas/restock-demand-forecasting" target="_blank">Code on GitHub</a><br>Data: <a href="https://archive.ics.uci.edu/dataset/502/online+retail+ii" target="_blank">Online Retail II</a>
 (UCI Machine Learning Repository, CC BY 4.0), a UK online gift wholesaler, Dec 2009 – Dec 2011. Demo project:
 forecasts can be wrong, so check the numbers against what you know about your shop before you order.</div>""")
