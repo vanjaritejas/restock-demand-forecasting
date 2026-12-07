@@ -1,0 +1,14 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# Warm paper page, dark ink, one blue action colour (see DESIGN.md).
+[theme]
+base = "light"
+primaryColor = "#1d4ed8"
+backgroundColor = "#fbfaf7"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#16181d"
+font = "sans serif"

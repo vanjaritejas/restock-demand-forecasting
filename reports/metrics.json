@@ -1,0 +1,129 @@
+{
+  "accuracy": {
+    "Last 4 weeks average": {
+      "wape": 0.6490142332348727,
+      "bias": -0.05859044086647132
+    },
+    "Same week last year": {
+      "wape": 1.0416660646950893,
+      "bias": 0.4174972779939768
+    },
+    "ML forecast (p50)": {
+      "wape": 0.5746870990945625,
+      "bias": -0.15969468958575878
+    },
+    "General ML, no calendar (p50)": {
+      "wape": 0.5731811766902409,
+      "bias": -0.3205175661523685
+    }
+  },
+  "stock_policies": {
+    "Order last 4 weeks average": {
+      "fill_rate": 0.646197662949328,
+      "lost_units": 269380.5,
+      "leftover_units": 224770.5,
+      "stockout_weeks": 0.44288793103448276
+    },
+    "ML: Lean (p50)": {
+      "fill_rate": 0.6328091056598394,
+      "lost_units": 279574.37346897187,
+      "leftover_units": 157984.9128493398,
+      "stockout_weeks": 0.4547413793103448
+    },
+    "ML: Balanced (p75)": {
+      "fill_rate": 0.7856737740406861,
+      "lost_units": 163185.2022044841,
+      "leftover_units": 423254.9706700359,
+      "stockout_weeks": 0.21635536398467434
+    },
+    "ML: Safe (p90)": {
+      "fill_rate": 0.8908820970484771,
+      "lost_units": 83080.95277455114,
+      "leftover_units": 959378.5130951082,
+      "stockout_weeks": 0.08955938697318008
+    },
+    "Order 1.3x last 4 weeks": {
+      "fill_rate": 0.7334804442418901,
+      "lost_units": 202924.52500000002,
+      "leftover_units": 373347.625,
+      "stockout_weeks": 0.33860153256704983
+    },
+    "General ML: Balanced (p75)": {
+      "fill_rate": 0.7267509223358485,
+      "lost_units": 208048.29549547535,
+      "leftover_units": 297481.86441199994,
+      "stockout_weeks": 0.2920258620689655
+    }
+  },
+  "same_service_comparison": {
+    "Balanced": {
+      "fill_rate": 0.7856737740406861,
+      "rule_multiplier": 1.5550000000000002,
+      "ml_leftover": 423254.9706700359,
+      "rule_leftover": 516655.29500000004,
+      "leftover_saving": 0.18077880016687742
+    },
+    "Safe": {
+      "fill_rate": 0.8908820970484771,
+      "rule_multiplier": 2.58,
+      "ml_leftover": 959378.5130951082,
+      "rule_leftover": 1170901.375,
+      "leftover_saving": 0.18064959732829056
+    }
+  },
+  "by_horizon": {
+    "1": {
+      "ml_wape": 0.5534966637707781,
+      "last4_wape": 0.6418151799022968
+    },
+    "2": {
+      "ml_wape": 0.5136896472009924,
+      "last4_wape": 0.605307486156917
+    },
+    "3": {
+      "ml_wape": 0.6058824379547305,
+      "last4_wape": 0.6935569380737304
+    },
+    "4": {
+      "ml_wape": 0.6253407852819831,
+      "last4_wape": 0.6602190756715727
+    }
+  },
+  "p90_coverage": 0.9104406130268199,
+  "p75_coverage": 0.7836446360153256,
+  "backtest_rows": 8352,
+  "backtest_products": 522,
+  "backtest_weeks": [
+    "2011-08-15",
+    "2011-11-28"
+  ],
+  "feature_importance": {
+    "target_week": 0.496,
+    "weeks_to_xmas": 0.0975,
+    "lag_1": 0.056,
+    "log_scale": 0.0558,
+    "last_year": 0.0518,
+    "mean_26": 0.0408,
+    "mean_4": 0.0407,
+    "zero_share_12": 0.0378,
+    "std_8": 0.0233,
+    "lag_2": 0.0214,
+    "mean_8": 0.0144,
+    "last_year_ratio": 0.0139,
+    "lag_3": 0.0111,
+    "lag_5": 0.0079,
+    "lag_4": 0.0072,
+    "lag_6": 0.0059,
+    "target_month": 0.0054,
+    "lag_7": 0.0049,
+    "lag_8": 0.0041,
+    "h": 0.004
+  },
+  "data": {
+    "products": 522,
+    "weeks": 105,
+    "first_week": "2009-11-30",
+    "last_week": "2011-11-28",
+    "total_units": 5151204.0
+  }
+}

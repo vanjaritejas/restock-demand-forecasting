@@ -1,0 +1,25 @@
+Loading data ...
+  522 products, 105 weeks (2009-11-30 to 2011-11-28)
+Backtest over the last 16 weeks ...
+  origin 2011-08-08: trained on 157,644 rows, forecast 2,088
+  origin 2011-09-05: trained on 165,996 rows, forecast 2,088
+  origin 2011-10-03: trained on 174,348 rows, forecast 2,088
+  origin 2011-10-31: trained on 182,700 rows, forecast 2,088
+Training final model on all data ...
+
+Accuracy on hidden weeks (WAPE, lower is better):
+  Last 4 weeks average     0.649   bias -0.059
+  Same week last year      1.042   bias +0.417
+  ML forecast (p50)        0.575   bias -0.160
+  General ML, no calendar (p50) 0.573   bias -0.321
+  p90 coverage: 0.910
+
+Stocking outcome:
+  Order last 4 weeks average   fill 0.646  lost   269,380  leftover   224,770
+  ML: Lean (p50)               fill 0.633  lost   279,574  leftover   157,985
+  ML: Balanced (p75)           fill 0.786  lost   163,185  leftover   423,255
+  ML: Safe (p90)               fill 0.891  lost    83,081  leftover   959,379
+  Order 1.3x last 4 weeks      fill 0.733  lost   202,925  leftover   373,348
+  General ML: Balanced (p75)   fill 0.727  lost   208,048  leftover   297,482
+
+Done in 116.7s
